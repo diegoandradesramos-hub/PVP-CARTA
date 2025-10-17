@@ -1,0 +1,36 @@
+ingredient,unit,usable_yield,notes
+Pan,unit,1.0,Brioche/baguette
+Carne de vacuno (burguer cruda),kg,0.7,Pérdida cocción ~30%
+Carne mezcla cerdo/ternera (90g),kg,0.72,Estimado hamburguesa simple
+Pollo pechuga,kg,0.9,Limpieza 10%
+Cachopo/ternera empanada,kg,0.75,Empanado y fritura
+Cerdo (lomo/solomillo),kg,0.85,Recorte/cocción
+Secreto ibérico,kg,0.85,Cocción
+Rosada (pescado) limpio,kg,0.85,Goteo/cocción
+Calamar limpio,kg,0.8,Fritura
+Langostino crudo,kg,0.8,Cocción
+Tomate fresco,kg,0.9,Recortes
+Lechuga,kg,0.8,Hojas externas
+Cebolla,kg,0.88,Pelar/recorte
+Queso lonchas/manchego,kg,0.98,Mermas bajas
+Huevo,unit,1.0,
+Bacon,kg,0.85,Pérdida grasa
+Patatas crudas,kg,0.75,Pelado+fritura
+Aceite de oliva,L,1.0,
+Salsas (burger/mayo/ketchup),kg,0.98,
+Base pizza (masa + tomate + mozzarella),unit,1.0,Costear por unidad si compras bases
+Pepperoni,kg,0.95,
+Quesos varios (cheddar/azul/cabra),kg,0.98,
+Atún lata escurrido,kg,0.95,
+Espárragos,kg,0.9,
+Zanahoria,kg,0.9,
+Picatostes,kg,0.98,
+Nueces/pasas,kg,0.98,
+Mayonesa/rosa/cesar,kg,0.98,
+Cerveza barril,L,0.95,Espuma
+"Refresco botella 0,5L",unit,1.0,
+"Agua 0,5L/1,5L",unit,1.0,
+Café molido,kg,1.0,
+Leche,L,1.0,
+Ginebra/whisky/ron/vodka (botella),L,0.97,Derrames/evap.
+Vino (botella),L,0.98,
